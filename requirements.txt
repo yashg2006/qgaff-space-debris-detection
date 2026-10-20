@@ -1,0 +1,14 @@
+# Python 3.14.2 (CPython, Windows x64, python.org installer); all runs on CPU.
+# Versions are those installed in the interpreter that produced the reported results.
+ultralytics==8.4.14
+torch==2.10.0
+torchvision==0.25.0
+pennylane==0.43.1
+scikit-learn==1.8.0
+numpy==2.4.0
+scipy==1.16.3
+matplotlib==3.10.8
+pandas==2.3.3
+opencv-python==4.13.0.92
+PyYAML==6.0.3
+pillow==12.1.0
