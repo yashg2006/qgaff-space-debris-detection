@@ -31,6 +31,16 @@ Datasets and model weights are **not** included (see [Data](#data)).
   weights) is in **`quantum_shared_model.py`** (`QuantumFusionModel`). Related PennyLane code is in
   `Quantum_fusion/file1.py` and `spark_quantum_fusion/spark_quantum_model.py`.
 
+## PennyLane QGAFF package and detector adapter (`qgaff_pqc_revised/`)
+
+A self-contained package that uses the real PennyLane circuit (`default.qubit`, 4 qubits,
+`AngleEmbedding` + 2 `StronglyEntanglingLayers`, 24 circuit weights) throughout:
+`QGAFFModel` (256 -> 4 -> PQC, concat 260 -> 32 + BatchNorm), the detector-integrated
+channel-attention adapter on the YOLOv8 Detect inputs (P3, P4, P5), adapter training and
+evaluation, feature-separability and ablation scripts, and test-time image perturbations.
+See [`qgaff_pqc_revised/README.md`](qgaff_pqc_revised/README.md) for what each script does,
+its data, splits, seeds and defaults. Run its scripts from inside `qgaff_pqc_revised/`.
+
 ## Requirements
 
 - Python **3.14.2** (CPython, Windows). The exact package versions used are in
@@ -157,6 +167,7 @@ and Streaks parts of the legacy scripts were not re-audited.
 README.md, LICENSE, CITATION.cff, CHANGES_REPORT.md, requirements_used.txt
 spark.yaml, data_cross.yaml            Ultralytics dataset configs (SPARK)
 quantum_shared_model.py                PennyLane QGAFF circuit (QuantumFusionModel)
+qgaff_pqc_revised/                     PennyLane QGAFF package + detector adapter (see its README)
 spark_yolo/                            SPARK CSV -> YOLO label conversion (valid)
 verify_spark_labels.py                 label overlay check (valid)
 revision_experiments/
