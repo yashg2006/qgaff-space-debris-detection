@@ -22,15 +22,20 @@ contact:
   - given-names: "Sherly"
     family-names: "Alphonse"
     affiliation: "School of Computer Science and Engineering, VIT Chennai 600127"
-version: 1.0.0
-date-released: 2026-10-13
+version: 1.0.3
+date-released: 2026-12-22
 license: MIT
+abstract: >-
+  The source code accompanying this manuscript provides the complete implementation of the
+  Quantum-Guided Adaptive Feature Fusion (QGAFF) framework, including the four-qubit
+  parameterized quantum circuit (PQC) implemented using PennyLane and the QGAFF-guided
+  channel-attention adapter. The repository also includes scripts for quantum and classical
+  feature extraction, feature-separability evaluation, adapter training, and cross-domain model
+  evaluation. Detailed instructions for executing the experimental pipeline and accessing the
+  datasets are provided in the accompanying README.md file.
 repository-code: "https://github.com/yashg2006/qgaff-space-debris-detection"
 doi: 10.5281/zenodo.23325631
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23325631
     description: "Concept DOI: all versions, resolves to the latest release"
-  - type: doi
-    value: 10.5281/zenodo.23325632
-    description: "Version DOI: v1.0.0"
